@@ -1,12 +1,12 @@
 ---
 name: Pong AI
-tagline: Due bot che prevedono dove arriva la palla
-description: Pong in JavaScript con p5.js e due avversari automatici, che campionano la traiettoria, calcolano i rimbalzi e si posizionano nel punto di arrivo. Scritto al quarto anno, dopo quasi due anni di programmazione.
-highlight: Geometria analitica, non machine learning
+tagline: Prevedere la traiettoria con la geometria, non con una rete
+description: Pong in JavaScript con due bot che campionano la traiettoria, calcolano i rimbalzi e si posizionano nel punto di arrivo. 575 righe e geometria analitica al posto del machine learning.
+highlight: 575 righe · 100 rimbalzi · zero ML
 stack:
-  - JavaScript
-  - p5.js
-languages: [JavaScript]
+  linguaggi: [JavaScript]
+  frontend: [p5.js]
+  giochi: [p5.js]
 types: [game, tool]
 priority: 5
 status: finished
@@ -74,6 +74,6 @@ Con `DebugMode` attivo il gioco disegna anche le linee della traiettoria calcola
 
 ## Stato e limiti
 
-Progetto concluso, non più mantenuto: era una dimostrazione per l'open day.
+Progetto concluso: era una dimostrazione per l'open day.
 
 I limiti: il codice è un file unico da 575 righe con variabili globali, e oggi lo dividerei; la palla può rimbalzare in modo poco realistico su angoli estremi; non ci sono test, perché la verifica era guardare la partita; e il nome "AI" è generoso, visto che dentro c'è geometria e nessun apprendimento.
